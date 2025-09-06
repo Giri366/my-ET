@@ -1,7 +1,0 @@
-video-editor/
-│
-├── index.html
-├── style.css
-├── app.js
-└── libs/
-    └── ffmpeg.min.js   <-- from ffmpeg.wasm
